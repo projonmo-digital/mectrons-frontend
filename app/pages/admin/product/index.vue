@@ -4,6 +4,13 @@ import { ref } from 'vue'
 import PendingProduct from '~/components/master-admin/product/PendingProduct.vue'
 import ApprovedProduct from '~/components/master-admin/product/ApprovedProduct.vue'
 
+useHead({
+  title: 'Products - Mectrons Admin',
+  meta: [
+    { name: 'description', content: 'Mectrons' }
+  ]
+})
+
 const selectedTab = ref('pending')
 
 </script>
