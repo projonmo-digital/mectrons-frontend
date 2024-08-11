@@ -16,7 +16,14 @@ const isModalOpen = ref(false)
             </div>
         </template>
         <template #content>
-            <div class="border">Content</div>
+            <div class="border">
+                <table>
+                    <tr>
+                        <td>Amount</td>
+                        <td></td>
+                    </tr>
+                </table>
+            </div>
         </template>
     </Modal>
 </template>
