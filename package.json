@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "nuxt build",
-    "dev": "nuxt dev",
+    "build": "node init && nuxt build",
+    "dev": "node init && nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
@@ -27,6 +27,7 @@
     "flowbite": "^2.3.0",
     "lucide-vue-next": "^0.378.0",
     "mitt": "^3.0.1",
+    "node-fetch": "^3.3.2",
     "nuxt": "^3.11.1",
     "pinia": "^2.1.7",
     "radix-vue": "^1.9.0",
